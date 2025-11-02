@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fajne Autka - Komis Samochodowy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #2b3a55;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .car {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            width: 300px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .car img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .car-info {
+            padding: 15px;
+        }
+
+        .car-info h3 {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: #007a3d;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: #2b3a55;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+
+        a.button {
+            display: inline-block;
+            background-color: #2b3a55;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+        a.button:hover {
+            background-color: #1f2a3d;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fajne Autka</h1>
+        <p>Twój zaufany komis samochodowy</p>
+    </header>
+
+    <section class="container">
+        <div class="car">
+            <img src="zdjęcia/bmw.png" alt="BMW 320d">
+            <div class="car-info">
+                <h3>BMW 320d</h3>
+                <p>Rok: 2017<br>Silnik: 2.0 Diesel<br>Przebieg: 125 000 km</p>
+                <p class="price">Cena: 69 900 zł</p>
+                <a href="#" class="button">Zobacz więcej</a>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="zdjęcia/audi.png" alt="audi A4">
+            <div class="car-info">
+                <h3>Audi A4</h3>
+                <p>Rok: 2018<br>Silnik: 2.0 Benzyna<br>Przebieg: 98 000 km</p>
+                <p class="price">Cena: 79 500 zł</p>
+                <a href="#" class="button">Zobacz więcej</a>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="zdjęcia/WieswagGolf.png" alt="Volkswagen Golf VII">
+            <div class="car-info">
+                <h3>Volkswagen Golf VII</h3>
+                <p>Rok: 2016<br>Silnik: 1.6 Diesel<br>Przebieg: 142 000 km</p>
+                <p class="price">Cena: 52 300 zł</p>
+                <a href="#" class="button">Zobacz więcej</a>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="zdjęcia/mecedes.png" alt="Mercedes C200">
+            <div class="car-info">
+                <h3>Mercedes C200</h3>
+                <p>Rok: 2019<br>Silnik: 2.0 Benzyna<br>Przebieg: 84 000 km</p>
+                <p class="price">Cena: 95 800 zł</p>
+                <a href="#" class="button">Zobacz więcej</a>
+            </div>
+        </div>
+        <div class="car">
+            <img src="zdjęcia/civic.png" alt="Honda Civic">
+            <div class="car-info">
+                <h3>Honda Civic</h3>
+                <p>Rok: 2017<br>Silnik: 1.5 Benzyna<br>Przebieg: 110 000 km</p>
+                <p class="price">Cena: 62 900 zł</p>
+                <a href="#" class="button">Zobacz więcej</a>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="zdjęcia/toyota.png" alt="Toyota Corolla">
+            <div class="car-info">
+                <h3>Toyota Corolla</h3>
+                <p>Rok: 2020<br>Silnik: 1.8 Hybrid<br>Przebieg: 72 000 km</p>
+                <p class="price">Cena: 87 400 zł</p>
+                <a href="#" class="button">Zobacz więcej</a>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="zdjęcia/fiat500.png" alt="Fiat 500">
+            <div class="car-info">
+                <h3>Fiat 500</h3>
+                <p>Rok: 2019<br>Silnik: 1.2 Benzyna<br>Przebieg: 65 000 km</p>
+                <p class="price">Cena: 48 700 zł</p>
+                <a href="#" class="button">Zobacz więcej</a>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="zdjęcia/mitsubishi.png" alt="Mitsubishi Lancer">
+            <div class="car-info">
+                <h3>Mitsubishi Lancer</h3>
+                <p>Rok: 2015<br>Silnik: 1.8 Benzyna<br>Przebieg: 135 000 km</p>
+                <p class="price">Cena: 55 200 zł</p>
+                <a href="#" class="button">Zobacz więcej</a>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Fajne Autka | Kontakt: kontakt@fajneautka.pl | Tel: 500 123 456</p>
+    </footer>
+
+</body>
+</html>
